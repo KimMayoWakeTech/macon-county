@@ -107,13 +107,13 @@ Project: Fall 2026
 - Creator: Mark Stebnicki
 - Date listed: October 23, 2022
 - Source: Pexels 
-- License: Free (Pexels License, pending confirmation)
+- License: Free (Pexels License)
 - License URL: https://www.pexels.com/license/
 - Original dimensions: 4908 x 3270 pixels
 - Modifications: Converted to WebP and cropped for
   responsive carousel display.
 - Original image URL: https://www.pexels.com/photo/aerial-photography-of-mountains-under-the-cloudy-sky-14144584/
-- Local filename: macon-county-mountain-landscape.wepb
+- Local filename: macon-county-mountain-landscape.webp
 - Used on: index.html
 
 #### Nantahala Whitewater Recreation
