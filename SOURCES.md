@@ -69,6 +69,11 @@ Project: Fall 2026
 
 ### Departments Page
 
+- Source: Macon County Employee Directory
+- Note: The official county directory link was unavailable during development. No external directory link was included in the educational prototype.
+- Used for: Department names and general service information.
+- Accessed: December 4, 2026.
+
 ### Residents Page
 
 ### Business Page
