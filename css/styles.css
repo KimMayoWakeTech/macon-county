@@ -74,6 +74,20 @@ main.site-container {
     padding-bottom: 48px;
 }
 
+/* Interior page content sections */
+.content-section {
+    margin-bottom: 2rem;
+}
+
+.content-section h2 {
+    margin-bottom: 1rem;
+}
+
+.content-section p {
+    max-width: 80ch;
+    line-height: 1.6;
+}
+
 /* Responsive Typography */
 @media (max-width: 767.98px) {
     h1 {
