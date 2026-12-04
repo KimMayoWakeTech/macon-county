@@ -1,0 +1,268 @@
+
+/* ========================================
+   Macon County, North Carolina
+   KAMplify Digital Solutions
+   Global Stylesheet
+   ======================================== */
+
+/* Color Palette */
+:root {
+    --forest-green: #234B43;
+    --mountain-blue: #2D6478;
+    --warm-cream: #F7F5EF;
+    --charcoal: #263238;
+    --white: #FFFFFF;
+    --muted-gold: #B58A43;
+}
+
+/* Global Styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--charcoal);
+    background-color: var(--warm-cream);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Typography */
+h1, h2, h3 {
+    color: var(--forest-green);
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.375rem;
+}
+
+/* Links */
+a {
+    color: var(--mountain-blue);
+}
+
+a:hover {
+    color: var(--forest-green);
+}
+
+/* Keyboard Accessibility */
+:focus-visible {
+    outline: 3px solid var(--mountain-blue);
+    outline-offset: 4px;
+}
+
+/* Shared Layout */
+.site-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+main.site-container {
+    flex: 1;
+    padding-top: 24px;
+    padding-bottom: 48px;
+}
+
+/* Responsive Typography */
+@media (max-width: 767.98px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Site Header */
+.site-header {
+    background-color: var(--white);
+    padding: 20px 0;
+    border-bottom: 3px solid var(--muted-gold);
+}
+
+.site-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.county-seal {
+    width: 90px;
+    height: auto;
+}
+
+.site-identity {
+    display: flex;
+    flex-direction: column;
+}
+
+.site-name {
+    color: var(--forest-green);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.site-state {
+    color: var(--charcoal);
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+/* Responsive Header */
+@media (max-width: 767.98px) {
+    .site-header {
+        padding: 12px 0;
+    }
+
+    .site-brand {
+        gap: 12px;
+    }
+
+    .county-seal {
+        width: 60px;
+    }
+
+    .site-name {
+        font-size: 1.5rem;
+    }
+
+    .site-state {
+        font-size: 1rem;
+    }
+}
+
+/* Primary Navigation */
+.site-nav {
+    background-color: var(--forest-green);
+    padding: 0;
+}
+
+.site-nav .nav-link {
+    color: var(--white);
+    font-weight: 600;
+    padding: 14px 16px;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus,
+.site-nav .nav-link.active,
+.site-nav .nav-link.show {
+    color: var(--white);
+    background-color: var(--mountain-blue);
+}
+
+.site-nav .nav-link:focus-visible,
+.site-nav .navbar-toggler:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: -4px;
+}
+
+/* Dropdown Navigation */
+.site-nav .dropdown-menu {
+    background-color: var(--white);
+    border: 1px solid var(--forest-green);
+    border-radius: 0 0 4px 4px;
+    margin-top: 0;
+}
+
+.site-nav .dropdown-item {
+    color: var(--charcoal);
+    padding: 10px 16px;
+}
+
+.site-nav .dropdown-item:hover,
+.site-nav .dropdown-item:focus {
+    color: var(--white);
+    background-color: var(--forest-green);
+}
+
+/* Mobile Navigation */
+.site-nav .navbar-toggler {
+    color: var(--white);
+    border-color: var(--white);
+    margin: 10px 0;
+    padding: 8px 12px;
+}
+
+.menu-label {
+    margin-left: 6px;
+    font-size: 1rem;
+}
+
+@media (max-width: 991.98px) {
+    .site-nav .nav-link {
+        width: 100%;
+        text-align: left;
+    }
+
+    .site-nav .dropdown-menu {
+        margin-bottom: 8px;
+    }
+}
+
+/* Site Footer */
+.site-footer {
+    background-color: var(--forest-green);
+    color: var(--white);
+    padding-top: 36px;
+    border-top: 3px solid var(--muted-gold);
+}
+
+.site-footer h2 {
+    color: var(--white);
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+}
+
+.site-footer a {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.site-footer a:hover {
+    text-decoration-thickness: 2px;
+}
+
+.site-footer a:focus-visible {
+    outline-color: var(--white);
+}
+
+.site-footer li {
+    margin-bottom: 10px;
+}
+
+/* Copyright and Disclaimer */
+.footer-bottom {
+    background-color: var(--charcoal);
+    text-align: center;
+    padding: 16px 0;
+    margin-top: 32px;
+    font-size: 0.875rem;
+}
+
+.footer-bottom p {
+    margin-bottom: 4px;
+}
+
+.footer-bottom p:last-child {
+    margin-bottom: 0;
+}
