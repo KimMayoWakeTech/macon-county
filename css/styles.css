@@ -322,3 +322,66 @@ main.site-container {
         margin-bottom: 0.5rem;
     }
 }
+/* ========================================
+   Quick Access Cards
+   ======================================== */
+
+.quick-access h2 {
+    margin-bottom: 1.25rem;
+}
+
+.quick-access-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100px;
+    padding: 1.25rem;
+    background-color: #ffffff;
+    color: #21483F;
+    border: 1px solid #21483F;
+    border-radius: 8px;
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.quick-access-card:hover,
+.quick-access-card:focus-visible {
+    background-color: #21483F;
+    color: #ffffff;
+}
+
+.quick-access-card:focus-visible {
+    outline: 3px solid #21483F;
+    outline-offset: 3px;
+}
+/* County Highlights and Events */
+
+.county-highlights h3 {
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.county-highlights a,
+.events-links a {
+    color: #2D6478;
+    text-decoration: underline;
+}
+
+.events-links {
+    background-color: #FFFFFF;
+    border: 1px solid #234B43;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.events-links ul {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+.events-links li {
+    margin-bottom: 0.75rem;
+}
