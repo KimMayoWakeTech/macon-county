@@ -385,3 +385,23 @@ main.site-container {
 .events-links li {
     margin-bottom: 0.75rem;
 }
+/* ========================================
+   Interior Page Headers
+   ======================================== */
+
+.section-hero {
+    margin-bottom: 2rem;
+}
+
+.section-hero h1 {
+    margin-bottom: 1rem;
+}
+
+.section-hero img {
+    display: block;
+    width: 100%;
+    height: clamp(200px, 30vw, 350px);
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 8px;
+}
