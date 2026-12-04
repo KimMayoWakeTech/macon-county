@@ -46,6 +46,27 @@ Project: Fall 2026
 
 ### Government Page
 
+- Source: Macon County Board of Commissioners
+- URL: https://gis.maconnc.org/www.maconnc.org/commissioners.html
+- Source: Commissioner Meeting Schedule and History
+- URL: https://gis.maconnc.org/www.maconnc.org/roster.html
+- Used for: Regular meeting schedule and public participation.
+- Accessed: December 4, 2026.
+
+### Macon County Courthouse
+
+- File: images/government-header.webp
+- Description: Macon County Courthouse in Franklin, North Carolina.
+- Photographer: Warren LeMay
+- Date: January 2, 2019
+- Source: Wikimedia Commons
+- URL: https://commons.wikimedia.org/wiki/File:Macon_County_Courthouse,_Franklin,_NC_(45741093365).jpg
+- License: CC0 1.0 Universal
+- License URL: https://creativecommons.org/publicdomain/zero/1.0/
+- Local filename: government-header.webp
+- Modifications: Converted to WebP for web optimization.
+- Usage: Government page header image.
+
 ### Departments Page
 
 ### Residents Page

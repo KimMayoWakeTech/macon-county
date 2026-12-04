@@ -419,3 +419,13 @@ main.site-container {
     object-position: center 20%;
     border-radius: 8px;
 }
+/* Government page hero image */
+.section-hero img.government-hero {
+    object-position: center 75%;
+}
+
+/* Meeting table */
+#meetings .table thead th {
+    background-color: #21483f;
+    color: #ffffff;
+}
