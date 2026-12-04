@@ -266,3 +266,59 @@ main.site-container {
 .footer-bottom p:last-child {
     margin-bottom: 0;
 }
+/* ========================================
+   Homepage Carousel
+   ======================================== */
+
+#homeCarousel {
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#homeCarousel .carousel-item img {
+    height: clamp(250px, 40vw, 500px);
+    object-fit: cover;
+    object-position: center;
+}
+
+#homeCarousel .carousel-caption {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 1rem;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+#homeCarousel .carousel-caption h2 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+#homeCarousel .carousel-caption p {
+    margin-bottom: 0;
+}
+/* Mobile Carousel Adjustments */
+@media (max-width: 576px) {
+    #homeCarousel .carousel-caption {
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 0.75rem 1rem 1.75rem;
+        border-radius: 0;
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    #homeCarousel .carousel-caption h2 {
+        font-size: 1.125rem;
+        margin-bottom: 0.25rem;
+    }
+
+    #homeCarousel .carousel-caption p {
+        font-size: 0.875rem;
+        line-height: 1.4;
+    }
+
+    #homeCarousel .carousel-indicators {
+        margin-bottom: 0.5rem;
+    }
+}
