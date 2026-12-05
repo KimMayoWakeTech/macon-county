@@ -311,6 +311,20 @@ main.site-container {
 #homeCarousel .carousel-caption p {
     margin-bottom: 0;
 }
+/* Accessible Carousel Controls */
+#homeCarousel .carousel-control-prev,
+#homeCarousel .carousel-control-next {
+    opacity: 1;
+}
+
+#homeCarousel .carousel-control-prev-icon,
+#homeCarousel .carousel-control-next-icon {
+    background-color: #21483e;
+    border-radius: 50%;
+    width: 2.75rem;
+    height: 2.75rem;
+    background-size: 50%;
+}
 /* Mobile Carousel Adjustments */
 @media (max-width: 576px) {
     #homeCarousel .carousel-caption {
